@@ -1,6 +1,6 @@
 {
-  "data_through_date": "2026-12-04",
-  "generated_at_utc": "2026-12-07T08:30:34.045383+00:00",
+  "data_through_date": "2026-12-07",
+  "generated_at_utc": "2026-12-08T08:30:34.554235+00:00",
   "methodology": {
     "cumulative_method": "OptionsSuite compounds official daily TWR geometrically from daily return observations.",
     "privacy": "Private brokerage state and identifiers are excluded from the public dataset.",
@@ -295,7 +295,8 @@
       47.41281020332791,
       47.45396700494238,
       47.47731774143031,
-      47.46001675402616
+      47.46001675402616,
+      47.3735171284593
     ],
     "daily_return_pct": [
       0.0,
@@ -583,7 +584,8 @@
       0.032542271,
       0.02791942,
       0.01583595,
-      -0.011731287
+      -0.011731287,
+      -0.058659715
     ],
     "date": [
       "2025-10-31",
@@ -871,7 +873,8 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07"
     ],
     "drawdown_pct": [
       0.0,
@@ -1159,30 +1162,31 @@
       -12.740366514596403,
       -12.716004131033154,
       -12.702181881089336,
-      -12.712423038677601
+      -12.712423038677601,
+      -12.763625682553513
     ]
   },
   "source_label": "Interactive Brokers official daily TWR",
   "summary": {
     "annualization_days": 252,
-    "annualized_volatility_pct": 49.42937298021529,
+    "annualized_volatility_pct": 49.34340640078945,
     "best_day_pct": 20.295216112,
-    "current_drawdown_pct": -12.712423038677601,
-    "data_end_date": "2026-12-04",
+    "current_drawdown_pct": -12.763625682553513,
+    "data_end_date": "2026-12-07",
     "data_start_date": "2025-10-31",
     "max_drawdown_pct": -28.35867330130971,
-    "mtd_return_pct": 0.06457606285077411,
-    "observation_count": 286,
-    "positive_day_rate_pct": 59.09090909090909,
+    "mtd_return_pct": 0.005878467716358138,
+    "observation_count": 287,
+    "positive_day_rate_pct": 58.88501742160279,
     "risk_free_rate_convention": "0% annual; OptionsSuite-derived",
-    "sharpe_ratio": 0.9382635957216895,
-    "since_inception_return_pct": 47.46001675402616,
-    "sortino_ratio": 1.0953585142104005,
-    "trailing_1m_return_pct": 4.858797938119608,
-    "trailing_1y_return_pct": 25.186672887432017,
-    "trailing_3m_return_pct": 1.222368352260772,
-    "trailing_6m_return_pct": 6.2531203534886615,
+    "sharpe_ratio": 0.9355795119606549,
+    "since_inception_return_pct": 47.3735171284593,
+    "sortino_ratio": 1.0925652961922585,
+    "trailing_1m_return_pct": 0.32455669202451354,
+    "trailing_1y_return_pct": 18.841151470967212,
+    "trailing_3m_return_pct": 1.1759173682512003,
+    "trailing_6m_return_pct": 13.669621946998278,
     "worst_day_pct": -16.183968811,
-    "ytd_return_pct": 27.710807518664726
+    "ytd_return_pct": 27.635892722950082
   }
 }
